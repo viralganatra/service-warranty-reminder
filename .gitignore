@@ -4,3 +4,4 @@ node_modules
 .bak
 .sst
 postman.env.json
+tsconfig.tsbuildinfo

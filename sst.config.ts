@@ -22,7 +22,7 @@ export default $config({
     const current = await aws.getCallerIdentity();
 
     $transform(sst.aws.Function, (args) => {
-      args.runtime = 'nodejs22.x';
+      args.runtime = 'nodejs26.x';
       args.url ??= $dev ? { authorization: 'iam' } : false;
       args.logging = {
         format: 'json',
